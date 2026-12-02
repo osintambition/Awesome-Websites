@@ -96,6 +96,7 @@ assisting cyber security experts
 82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
+85. [BotsTest](https://botstest.com/) - Browse robot model profiles with source-linked specs and find embodied AI models, datasets, benchmarks, and learning roadmaps.
 
   **Many more will be added soon.**
 
