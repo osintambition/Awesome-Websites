@@ -3,6 +3,8 @@ A Collection of some awesome websites to make your life easier and save time.
 
 Looking for OSINT tools? Browse the free directory at [osinttools.io](https://osinttools.io).
 
+Want to map a domain's attack surface? Try [Spiderfootplus](https://spiderfootplus.com), our open-source OSINT scanner.
+
 ## Authors
 
 - [@osintambition](https://github.com/osintambition)
